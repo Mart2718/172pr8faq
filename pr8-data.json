@@ -129,6 +129,29 @@
         "faq-8",
         "faq-10"
       ]
+    },
+    {
+      "id": "vid-4",
+      "title": "Solving Quadratic Inequalities",
+      "url": "https://youtu.be/tgaVLRKSCH4",
+      "description": "A full lesson on solving quadratic inequalities: move everything to one side, find the boundary points, test each region, and write the answer in interval notation.",
+      "category": "solving",
+      "relatedFaqs": [
+        "faq-1",
+        "faq-2",
+        "faq-3"
+      ]
+    },
+    {
+      "id": "vid-5",
+      "title": "Solve Quadratic Inequalities from a Graph Only",
+      "url": "https://youtu.be/7TiaKRFmsEA",
+      "description": "Reads where a parabola is above or below the x-axis from its graph to solve a quadratic inequality without algebra.",
+      "category": "solving",
+      "relatedFaqs": [
+        "faq-4",
+        "faq-5"
+      ]
     }
   ],
   "apps": [],
